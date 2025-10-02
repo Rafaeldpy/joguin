@@ -1,0 +1,16 @@
+canvas {
+border: 2px solid rgb(71, 0, 0);
+background: #8b8b8b;
+display: block;
+margin: auto;
+}
+body {
+text-align: center;
+font-family: Arial, sans-serif;
+}
+#gameOver {
+font-size: 28px;
+font-weight: bold;
+color: rgb(74, 0, 143);
+display: none;
+}
